@@ -14,4 +14,4 @@ Construo pipelines de dados com arquitetura Bronze / Silver / Gold, Delta Lake e
 Python • SQL • PySpark • Databricks • Delta Lake • Git
 
 ### 📫 Contato
-[LinkedIn](https://www.linkedin.com/in/seu-linkedin) • samirmarcelors
+https://www.linkedin.com/in/samirmarcelors
