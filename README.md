@@ -15,3 +15,7 @@ Python • SQL • PySpark • Databricks • Delta Lake • Git
 
 ### 📫 Contato
 https://www.linkedin.com/in/samirmarcelors
+
+### 📫 Contato
+<a href="https://nexttargetnew.wixsite.com/nexttarget/" target="_blank">🌐 Meu Site - Next Target</a> • 
+<a href="https://www.linkedin.com/in/seu-linkedin" target="_blank">LinkedIn</a>
