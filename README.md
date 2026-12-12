@@ -1,16 +1,17 @@
-## Hi there 👋
+![Banner](banner.png)
 
-<!--
-**samirmarcelors/samirmarcelors** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 👋 Olá, eu sou o Samir Marcelo
 
-Here are some ideas to get you started:
+**Engenharia de Dados | Databricks | Python | SQL | Spark**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Construo pipelines de dados com arquitetura Bronze / Silver / Gold, Delta Lake e Unity Catalog.
+
+### 🚀 Projetos em destaque
+- **projeto-engenharia-dados-databricks** - Pipeline completo com PySpark e Delta Lake
+- **detector-fraude-financeira** - Detecção de fraudes com Python
+
+### 🛠️ Stack
+Python • SQL • PySpark • Databricks • Delta Lake • Git
+
+### 📫 Contato
+[LinkedIn](https://www.linkedin.com/in/seu-linkedin) • samirmarcelors
